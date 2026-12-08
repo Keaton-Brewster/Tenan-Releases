@@ -1,11 +1,9 @@
 # Tenan — Privacy Policy
 
-**Effective date:** _[set on publication]_
+**Effective date:** 8 December 2026
 **Provided by:** Millwright LLC, a Missouri limited liability company, Jackson County, Missouri, United States ("Millwright", "we", "us")
 
 This policy explains what information Tenan collects, why, and who can see it. It covers the Tenan desktop application and the **Tenan account service** it signs in to. Tenan is built to keep your clients' data on your own machine, so most of what Tenan handles never reaches us at all.
-
-> This policy is written in plain language. It is **not a substitute for legal advice**, and should be reviewed by counsel before it is relied on.
 
 ---
 

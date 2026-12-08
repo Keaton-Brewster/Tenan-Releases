@@ -1,6 +1,6 @@
 # Tenan — Terms of Use
 
-**Effective date:** 23 November 2026 (version 2026-11-23)
+**Effective date:** 8 December 2026 (version 2026-12-08)
 **Provided by:** Millwright LLC, a Missouri limited liability company, Jackson County, Missouri, United States ("Millwright", "we", "us")
 **Applies to:** the Tenan desktop application ("Tenan", "the application", "the software"), the Tenan account service it signs in to, and anyone who installs or uses them ("you").
 
@@ -8,13 +8,13 @@ These terms sit alongside the **Tenan Proprietary Software License Agreement** (
 
 **Meaning of "data":** in these terms, **"data" is defined broadly**. It means any data, content and records **and** all **configuration**, including environment, tenant, security and application configuration such as security roles, permissions, cloud flows, connections, solutions, customizations, settings and metadata, that is accessed, created, modified or deleted through Tenan. Every reference to "data" below carries this meaning, so any disclaimer of liability for "loss of data" applies equally to loss, corruption or unwanted change of configuration.
 
-> These terms are written in plain language and are intended to be legally operative. They are **not a substitute for legal advice**, and should be reviewed by counsel before they are relied on.
-
 ---
 
 ## 1. Acceptance
 
-Before you first use Tenan, and again whenever these terms or the License Agreement change materially, Tenan shows you both documents and asks you to tick **"I agree"**. By ticking it, or by installing, signing in to or using Tenan, you agree to these terms and to the License Agreement. If you use Tenan on behalf of an organization, you accept them on that organization's behalf and confirm you have authority to do so. **If you do not agree, do not install or use Tenan.**
+Before you first use Tenan, and again whenever these terms or the License Agreement change materially, Tenan shows you both documents and asks you to tick **"I agree"**. By ticking it, or by installing, signing in to or using Tenan, you agree to these terms and to the License Agreement. Ticking "I agree" is your electronic signature, with the same effect as signing a written agreement. If you use Tenan on behalf of an organization, you accept them on that organization's behalf and confirm you have authority to do so. **If you do not agree, do not install or use Tenan.**
+
+**Tenan is for business and professional use only.** By accepting, you confirm that you are using Tenan in the course of a trade, business or profession (including as an individual consultant), and not as a consumer for personal, family or household purposes.
 
 We keep a record of each acceptance: your account, the version you accepted, when you accepted it, and the version of Tenan you were using.
 
@@ -65,7 +65,7 @@ We may change what each plan includes, or the Free limits, from time to time. We
 
 You may use Tenan to deliver consulting, implementation, support or managed services to **your own clients**, against tenants and environments you are authorized to access. You may not offer Tenan itself to anyone else as a hosted or shared service, or let your clients operate your copy of it. Section 2 of the License Agreement sets out the full restrictions.
 
-You are responsible to your clients, and to anyone else whose tenants or systems you access with Tenan, for the work you do with it, including anything its AI features do while you use them. **Your clients are not parties to these terms, and Millwright has no obligations to them.** If one of them, or anyone else, makes a claim against Millwright that relates to your use of Tenan, you agree to defend and indemnify Millwright as set out in Section 5(g) of the License Agreement.
+You are responsible to your clients, and to anyone else whose tenants or systems you access with Tenan, for the work you do with it, including anything its AI features do while you use them. **Your clients are not parties to these terms, and Millwright has no obligations to them.** If one of them, or anyone else, makes a claim against Millwright that relates to your use of Tenan, you agree to defend and indemnify Millwright as set out in Section 6 of the License Agreement, **including where the claim alleges that Millwright was negligent.**
 
 ---
 
@@ -118,7 +118,9 @@ Tenan is provided **"AS IS" and "AS AVAILABLE", without warranty of any kind**, 
 - Millwright, and anyone providing Tenan on its behalf, **shall not be liable for any loss of data (as broadly defined above, including configuration), data or configuration corruption, business interruption, or any indirect, incidental, special, consequential or punitive damages** arising out of or related to your use of (or inability to use) Tenan.
 - This expressly includes, **without limitation, any loss, corruption or damage to data resulting from AI-generated output, or from unsupervised, unverified or unconfirmed use of the AI features**, including in modes that run actions without asking. You assume full responsibility for supervising the AI assistant and for verifying its output and actions.
 - Liability for loss of data that adequate backups would have prevented is excluded.
-- Our total liability is limited as set out in Section 7 of the License Agreement.
+- **These exclusions and limits apply even where the loss is caused by Millwright's own negligence**, including negligence in designing, building or operating Tenan.
+- Our total liability is limited as set out in Section 8 of the License Agreement.
+- Nothing in these terms limits liability for fraud, gross negligence or willful misconduct, or any liability the law does not allow to be limited.
 
 Some jurisdictions do not allow certain limitations; where that applies, the above limitations apply to the fullest extent permitted.
 
@@ -132,7 +134,7 @@ You agree to use Tenan only against tenants and environments **you are authorize
 
 ## 12. Ending your use
 
-You can stop using Tenan at any time, and ask us to delete your Tenan account (see the Privacy Policy). We may end or suspend your access as described in Section 5 and in the License Agreement. Sections 6, 9, 10 and 13 continue to apply after your use ends.
+You can stop using Tenan at any time, and ask us to delete your Tenan account (see the Privacy Policy). We may end or suspend your access as described in Section 5 and in the License Agreement. Sections 4, 6, 9, 10 and 13 continue to apply after your use ends.
 
 ---
 

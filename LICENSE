@@ -5,9 +5,8 @@ Copyright (c) 2026 Millwright LLC. All rights reserved.
 IMPORTANT — READ CAREFULLY. This License Agreement ("Agreement") is a legal
 agreement between you (either an individual or a single entity, "You") and
 Millwright LLC, a Missouri limited liability company ("Licensor"), for the
-Tenan software, including all executables,
-source code, data files, documentation, and associated materials
-(collectively, the "Software").
+Tenan software, including all executables, source code, data files,
+documentation, and associated materials (collectively, the "Software").
 
 BY INSTALLING, COPYING, ACCESSING, OR OTHERWISE USING THE SOFTWARE, YOU AGREE
 TO BE BOUND BY THE TERMS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT
@@ -29,6 +28,11 @@ professional services to Your own clients.
 
 The plan You hold under the Tenan Terms of Use (for example, Free or Firm)
 determines the features, number of users, and support You are entitled to.
+
+BUSINESS USE ONLY. The Software is provided for business and professional use.
+You represent that You are acquiring and using it in the course of a trade,
+business, or profession (including as an individual consultant), and not as a
+consumer for personal, family, or household purposes.
 
 No other rights are granted. All rights not expressly granted in this Agreement
 are reserved by Licensor.
@@ -101,22 +105,17 @@ any other material breach not cured within ten (10) days.
 
 Upon termination, You must immediately cease all use of the Software and
 permanently destroy all copies in Your possession or control, and certify such
-destruction to Licensor in writing upon request. Sections 2, 3, 5, 6, 7, 8, and
-9 survive termination.
+destruction to Licensor in writing upon request. Sections 2, 3, 5, 6, 7, 8, 9,
+and 10 survive termination.
 
 --------------------------------------------------------------------------------
-5. REMEDIES AND FINANCIAL RESPONSIBILITY FOR VIOLATIONS
+5. REMEDIES FOR VIOLATIONS
 --------------------------------------------------------------------------------
 
-You acknowledge and agree that:
-
-  (a) DAMAGES. If You redistribute, modify, reverse engineer, or otherwise use
-      the Software in violation of Section 2, You shall be financially liable
-      to Licensor for all resulting damages, including direct, indirect,
-      consequential, and incidental damages; all lost license fees, lost
-      profits, and lost business opportunities of Licensor; any profits,
-      revenue, or other benefit You or any third party derived from the
-      violating conduct; and all costs of investigation and enforcement.
+  (a) DAMAGES. If You breach Section 2 or Section 3, You are liable to Licensor
+      for the damages that breach causes, including lost license fees and any
+      profit, revenue, or other benefit You or any third party derived from
+      the violating conduct.
 
   (b) STATUTORY AND OTHER RELIEF. Unauthorized copying, distribution, or
       modification of the Software also constitutes copyright infringement and,
@@ -125,46 +124,58 @@ You acknowledge and agree that:
       equity, cumulatively and not alternatively, including statutory damages
       and enhanced damages for willful infringement.
 
-  (c) LIQUIDATED DAMAGES. Because the harm from unauthorized redistribution or
-      modification is difficult to quantify precisely, You agree that for each
-      unauthorized copy conveyed to a third party, and for each derivative work
-      created or distributed, You shall pay Licensor as liquidated damages, and
-      not as a penalty, the greater of (i) five thousand U.S. dollars
-      (USD $5,000) or (ii) Licensor's then-current list price for the Software
-      multiplied by the number of persons or devices that received or could
-      access the unauthorized copy or derivative work. The parties agree this
-      amount is a reasonable pre-estimate of Licensor's loss. Liquidated damages
-      under this subsection are in lieu of actual damages for the same copies,
-      at Licensor's election.
+  (c) EQUITABLE RELIEF. A breach of Section 2 or Section 3 may cause Licensor
+      harm that money damages alone cannot adequately remedy. Licensor may seek
+      an injunction or other equitable relief in addition to any other remedy.
 
-  (d) INJUNCTIVE RELIEF. A breach of Section 2 or Section 3 causes irreparable
-      harm for which monetary damages alone are inadequate. Licensor is
-      entitled to immediate injunctive and other equitable relief without the
-      requirement to post bond or prove actual damages.
-
-  (e) COSTS AND FEES. You shall reimburse Licensor for all reasonable
+  (d) COSTS AND FEES. You shall reimburse Licensor for all reasonable
       attorneys' fees, expert fees, and costs incurred in enforcing this
       Agreement, in any action in which Licensor substantially prevails.
 
-  (f) AUDIT. Upon reasonable notice and not more than once per twelve (12)
+  (e) AUDIT. Upon reasonable notice and not more than once per twelve (12)
       months absent suspected breach, Licensor may audit Your use of the
       Software to verify compliance. If an audit reveals underpayment or
       unlicensed use, You shall pay the shortfall plus the cost of the audit.
 
-  (g) INDEMNITY. You shall defend, indemnify, and hold harmless Licensor and
-      its members, managers, officers, employees, and agents from and against
-      any claim, demand, loss, liability, damage, fine, or expense (including
-      reasonable attorneys' fees) arising out of or related to: (i) Your
-      breach of this Agreement; (ii) Your use of the Software, including any
-      action taken by its AI features while You use them; or (iii) any claim
-      by a third party, including Your clients, Your employer, and the owners
-      or users of any tenant, environment, or system You access with the
-      Software, that relates to Your use of the Software or to data or
-      configuration accessed, created, modified, or deleted through it. This
-      indemnity applies whether or not You are in breach of this Agreement.
+--------------------------------------------------------------------------------
+6. INDEMNIFICATION
+--------------------------------------------------------------------------------
+
+  (a) You shall defend, indemnify, and hold harmless Licensor and its members,
+      managers, officers, employees, and agents (the "Licensor Parties") from
+      and against any claim, demand, suit, loss, liability, damage, fine,
+      penalty, or expense (including reasonable attorneys' fees) arising out of
+      or related to:
+
+        (i)   Your breach of this Agreement or the Tenan Terms of Use;
+
+        (ii)  Your use of the Software, including any action taken or output
+              produced by its AI features while You use them, and any action
+              You approved or allowed to run without approval; or
+
+        (iii) any claim by a third party, including Your clients, Your
+              employer, and the owners or users of any tenant, environment, or
+              system You access with the Software, that relates to Your use of
+              the Software, to services You provide using it, or to data or
+              configuration accessed, created, modified, or deleted through it.
+
+  (b) THIS INDEMNITY APPLIES EVEN IF THE CLAIM ALLEGES OR ARISES FROM THE
+      NEGLIGENCE OF ANY LICENSOR PARTY, INCLUDING NEGLIGENCE IN THE DESIGN,
+      DEVELOPMENT, OR OPERATION OF THE SOFTWARE, AND WHETHER OR NOT YOU ARE IN
+      BREACH OF THIS AGREEMENT. It does not apply to the extent a claim is
+      finally determined by a court to have resulted from a Licensor Party's
+      gross negligence, willful misconduct, or fraud, or to a claim that the
+      Software, as provided by Licensor and used in accordance with this
+      Agreement, infringes a third party's intellectual property rights.
+
+  (c) Licensor will notify You of any claim for which it seeks indemnity, and
+      may take part in the defense with counsel of its choice at its own
+      expense. You may not settle a claim in a way that admits fault by, or
+      imposes any obligation on, a Licensor Party without Licensor's written
+      consent.
 
 --------------------------------------------------------------------------------
-6. NO WARRANTY
+7. NO WARRANTY
 --------------------------------------------------------------------------------
 
 THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
@@ -180,35 +191,53 @@ responsible for those services, their availability, their terms, or any action
 the Software takes against Your tenants at Your direction.
 
 --------------------------------------------------------------------------------
-7. LIMITATION OF LIABILITY
+8. LIMITATION OF LIABILITY
 --------------------------------------------------------------------------------
 
-TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL LICENSOR
-BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE, OR
-CONSEQUENTIAL DAMAGES, OR FOR LOSS OF PROFITS, REVENUE, DATA, GOODWILL, OR
-BUSINESS INTERRUPTION, ARISING OUT OF OR RELATED TO THE SOFTWARE OR THIS
-AGREEMENT, HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, EVEN IF ADVISED OF
-THE POSSIBILITY OF SUCH DAMAGES.
+  (a) EXCLUDED DAMAGES. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW,
+      NEITHER PARTY SHALL BE LIABLE TO THE OTHER FOR ANY INDIRECT, INCIDENTAL,
+      SPECIAL, EXEMPLARY, PUNITIVE, OR CONSEQUENTIAL DAMAGES, OR FOR LOSS OF
+      PROFITS, REVENUE, DATA (INCLUDING CONFIGURATION), GOODWILL, OR BUSINESS
+      INTERRUPTION, ARISING OUT OF OR RELATED TO THE SOFTWARE OR THIS
+      AGREEMENT, WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT
+      LIABILITY, OR ANY OTHER THEORY, EVEN IF ADVISED OF THE POSSIBILITY OF
+      SUCH DAMAGES.
 
-LICENSOR'S TOTAL AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THIS
-AGREEMENT SHALL NOT EXCEED THE AMOUNTS ACTUALLY PAID BY YOU TO LICENSOR FOR THE
-SOFTWARE IN THE TWELVE (12) MONTHS PRECEDING THE EVENT GIVING RISE TO THE
-CLAIM, OR ONE HUNDRED U.S. DOLLARS (USD $100), WHICHEVER IS GREATER.
+  (b) CAP. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, LICENSOR'S TOTAL
+      AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THE SOFTWARE OR THIS
+      AGREEMENT, WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT
+      LIABILITY, OR ANY OTHER THEORY, SHALL NOT EXCEED THE AMOUNTS ACTUALLY
+      PAID BY YOU TO LICENSOR FOR THE SOFTWARE IN THE TWELVE (12) MONTHS
+      PRECEDING THE EVENT GIVING RISE TO THE CLAIM, OR ONE HUNDRED U.S.
+      DOLLARS (USD $100), WHICHEVER IS GREATER.
 
-The limitations in this Section 7 apply to Licensor only and do not limit Your
-liability under Section 5.
+  (c) LICENSOR'S OWN NEGLIGENCE. YOU EXPRESSLY AGREE THAT THE EXCLUSIONS AND
+      LIMITS IN THIS SECTION 8 APPLY TO CLAIMS BASED ON LICENSOR'S OWN
+      NEGLIGENCE.
+
+  (d) EXCEPTIONS. Section 8(a) does not limit Your liability under Sections 5
+      and 6 or for Your breach of Section 2 or 3. Nothing in this Agreement
+      limits either party's liability for fraud, gross negligence, or willful
+      misconduct, or any liability that applicable law does not allow to be
+      limited.
+
+  (e) BASIS OF THE BARGAIN. These limitations are an essential basis of the
+      bargain between the parties. Licensor would not provide the Software,
+      free of charge or at its prices, without them. They apply even if a
+      limited remedy fails of its essential purpose.
 
 --------------------------------------------------------------------------------
-8. THIRD-PARTY COMPONENTS
+9. THIRD-PARTY COMPONENTS
 --------------------------------------------------------------------------------
 
 The Software incorporates third-party open-source components, each governed by
 its own license. Those licenses apply only to their respective components and
-grant You no rights in the Software as a whole. A list of such components and
-their notices is available from Licensor on request.
+grant You no rights in the Software as a whole. The components and their
+license notices are listed in the file THIRD-PARTY-NOTICES.txt, which is
+included with the Software in its installation folder.
 
 --------------------------------------------------------------------------------
-9. GENERAL
+10. GENERAL
 --------------------------------------------------------------------------------
 
   (a) EXPORT. You shall comply with all applicable export control and sanctions
@@ -239,9 +268,14 @@ their notices is available from Licensor on request.
       Software and supersedes all prior proposals and communications. If this
       Agreement and the Terms of Use conflict, this Agreement governs.
 
-  (g) MODIFICATION OF TERMS. Licensor may issue updated terms with new versions
-      of the Software; continued use of a new version constitutes acceptance of
-      the terms accompanying it.
+  (g) CHANGES. Licensor may update this Agreement. When it changes materially,
+      the Software asks You to accept the updated Agreement before You
+      continue to use it. Continued use of a version of the Software that
+      accompanies updated terms also constitutes acceptance of them.
+
+  (h) ELECTRONIC ACCEPTANCE. Your acceptance of this Agreement in the Software
+      (by ticking "I agree" and continuing) is Your electronic signature and
+      has the same effect as a signed written agreement.
 
 --------------------------------------------------------------------------------
 
